@@ -2,11 +2,16 @@
 
 ### Curso Go: A Linguagem do Google
 
-[Exercícios](https://github.com/davidomartins/-Go/tree/main/Exercicios/Go/src)
+#### Exercícios:
+[Hello Word](https://github.com/davidomartins/-Go/tree/main/Exercicios/Go/src/hello)
+[Monitoramento de Sites](https://github.com/davidomartins/-Go/tree/main/Exercicios/Go/src/sitemonitor)
 
 [Certificado de conclusão](https://github.com/davidomartins/-Go/blob/main/Certificado/Curso%20Alura%20-%20Go%20-%20A%20Linguagem%20do%20Google.pdf)
 
 ### Curso Go: Orientação a Objetos
+
+#### Exercícios:
+[Contas Bancárias](https://github.com/davidomartins/-Go/tree/main/Exercicios/Go/src/banco)
 
 [Certificados de conclusão](https://github.com/davidomartins/-Go/blob/main/Certificado/Curso%20Alura%20-%20Liguagem%20Go%20-%20Orienta%C3%A7%C3%A3o%20a%20Objetos.pdf)
 
