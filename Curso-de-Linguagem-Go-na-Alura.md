@@ -10,7 +10,7 @@
 
 [Certificado de conclusão](https://github.com/davidomartins/-Go/blob/main/Certificado/Curso%20Alura%20-%20Go%20-%20A%20Linguagem%20do%20Google.pdf)
 
-### Curso Go: Orientação a Objetos
+![](https://www.alura.com.br/assets/api/share/curso-go-lang-oo.png)
 
 #### Exercícios:
 [Contas Bancárias](https://github.com/davidomartins/-Go/tree/main/Exercicios/Go/src/banco)
