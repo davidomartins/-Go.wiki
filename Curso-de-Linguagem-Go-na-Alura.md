@@ -1,6 +1,8 @@
 ## Curso de Linguagem de programação Go na Alura
 
-### Curso Go: A Linguagem do Google
+### Cursos
+
+![](https://www.alura.com.br/assets/api/share/curso-golang.png)
 
 #### Exercícios:
 [Hello Word](https://github.com/davidomartins/-Go/tree/main/Exercicios/Go/src/hello)
